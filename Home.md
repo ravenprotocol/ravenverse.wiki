@@ -73,15 +73,3 @@ The foundation for any Machine Learning or Deep Learning Framework. Simply put, 
      a = Tensor([[2,3,4],[3,4,5],[5,6,7]])
      b = Tensor([[3],[4],[6]])
      c = a.matmul(b)
-
-     
-#### How to contribute:
-
-Step 1: Fork
-
-Step 2: Write your code
-
-Step 3: Create a pull request
-
-#### License
-[MIT License](https://github.com/ravenprotocol/raven-distribution-framework/blob/master/LICENSE)
